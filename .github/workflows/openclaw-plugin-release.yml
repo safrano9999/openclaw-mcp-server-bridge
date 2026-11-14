@@ -7,7 +7,7 @@ on:
   pull_request:
   workflow_dispatch:
 env:
-  LITELLM_FREE_REF: ec90093347c29cacb82254773d48bd0b5a759c0e
+  LITELLM_FREE_REF: 75090b82c2c6c093efa05f0af62c82793abadbf7
 permissions:
   contents: read
 concurrency:
