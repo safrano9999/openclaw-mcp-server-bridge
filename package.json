@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "description": "Generic OpenClaw MCP server, direct notifications and Python event handlers",
-  "license": "UNLICENSED",
+  "license": "MIT",
   "scripts": {
     "test": "node --test test/*.test.js",
     "build": "node scripts/build.js",
